@@ -12,10 +12,10 @@ conda activate svs
 
 The directory was made in
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_data/
+/lustre/isaac24/proj/UTK0505/apenicks/module3_data/test3
 ```
 
-A slurm job submission script 'minimap2_wg.qsh' to map the pre-trimmed PacBio HiFi reads 'CherBrave3.trimmed.fq.gz' against the complete reference genome 'AppSpring_1.0.0_Hap1.Chr.fasta', pipe the output into 'samtools sort', index the BAM file, and generate mapping statistics and coverage reports. 
+A slurm job submission script 'minimap2_wg.qsh' to map the pre-trimmed Cornus florida Brave-3 reads 'CherBrave3.trimmed.fq.gz' against the complete reference genome 'AppSpring_1.0.0_Hap1.Chr.fasta', bypassing 'fastplong' re-execution:  
 
 To open a Slurm script
 
@@ -56,8 +56,10 @@ samtools stats $SAMPLE.bam > $SAMPLE.stats.txt
 samtools coverage $SAMPLE.bam > $SAMPLE.coverage.txt
 ```
 
-To activate the script
+To activate the script and submit the alignment job:
 ```sbatch minimap2_wg.qsh```
+
+
 
 
 
