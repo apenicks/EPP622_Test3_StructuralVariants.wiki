@@ -1,10 +1,10 @@
-## Step 2: Structural Variant Calling (cuteSV + bcftools)
+## Step 2: Structural Variant Calling (cuteSV + SURVIVOR)
 
-'cuteSV' is a sensitive, high-throughput structural variant caller optimized for long read sequencing, capable of detecting insertions, deletions, inversions, and translocations across a whole genome. 'bcftools stats' is used to evaluate the resulting variant call format file. 
+'cuteSV' is a sensitive, high-throughput structural variant caller optimized for long read sequencing, capable of detecting insertions, deletions, inversions, and translocations across a whole genome. 'SURVIVOR stats' is used to generate summary statistics on the resulting VCF file. 
 
 ### Commands
 
-Command to activate the Conda environment containing 'cuteSV' and 'bcftools stats':
+Command to activate the Conda environment containing 'cuteSV' and 'SURVIVOR':
 ```
 conda activate svs
 ```
@@ -54,7 +54,7 @@ cuteSV \
   --max_cluster_bias_DEL 100 \
   --diff_read_len_DEL 100
 
-bcftools stats $OUTDIR/$PREFIX.vcf > $OUTDIR/$PREFIX.vcf.stats.txt
+SURVIVOR stats $OUTDIR/$PREFIX.vcf -1 -1 -1 $OUTDIR/$PREFIX.vcf.stats.txt
 ```
 
 Activate the script: 
