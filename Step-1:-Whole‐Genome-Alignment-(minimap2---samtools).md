@@ -4,25 +4,26 @@
 
 'minimap2' is a sequence alignment program designed to align genomic DNA or long reads against a reference genome, utilizing the '-x map-hifi' preset sepcifically optimiazed for PacBio HiFi reads. 'samtools' was utilized for coordinate-sort, index, and to generate quality metrics for the resulting alignment files. 
 
-To activate both 'minimap2' and 'samtools' the Conda environment needed to be activated.
+To activate both 'minimap2' and 'samtools' the Conda environment needed to be activated:
 
 ```
 conda activate svs
 ```
 
-The directory was made in
+The directory was made in:
 ```
 /lustre/isaac24/proj/UTK0505/apenicks/module3_data/
 ```
 
 A slurm job submission script 'minimap2_wg.qsh' to map the pre-trimmed Cornus florida Brave-3 reads 'CherBrave3.trimmed.fq.gz' against the complete reference genome 'AppSpring_1.0.0_Hap1.Chr.fasta', bypassing 'fastplong' re-execution:  
 
-To open a Slurm script
+To open a Slurm script:
 
 ```
 vi minimap2_wg.qsh
 ```
 
+Text for the script:
 ```
 #!/bin/bash
 #SBATCH --job-name minimap2_wg
