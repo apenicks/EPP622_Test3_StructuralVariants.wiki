@@ -57,7 +57,29 @@ samtools coverage $SAMPLE.bam > $SAMPLE.coverage.txt
 ```
 
 To activate the script and submit the alignment job:
-```sbatch minimap2_wg.qsh```
+```
+sbatch minimap2_wg.qsh
+```
+
+Input Trimmed Reads Path:
+```
+/lustre/isaac24/proj/UTK0505/module3_data/01_fastplong/CherBrave3.trimmed.fq.gz
+```
+
+Reference Genome Path:
+```
+/lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta
+```
+
+Coordinate-Sorted BAM Path:
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2/CherBrave3_wg.bam
+```
+
+Mapping Statistics Path:
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2/CherBrave3_wg.stats.txt
+```
 
 
 
