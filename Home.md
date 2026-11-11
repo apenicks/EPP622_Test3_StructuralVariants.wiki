@@ -4,6 +4,6 @@ Your Name: Amanda
 
 Server: Isaac
 
-Repository URL: https://github.com/apenicks/Test-2-Structural-Variants/wiki/_new
+Repository URL: https://github.com/apenicks/EPP622_Test3_StructuralVariants/wiki
 
 
