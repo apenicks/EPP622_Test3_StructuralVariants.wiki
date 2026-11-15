@@ -76,7 +76,7 @@ VCF Statstics Path:
 
 A new directory is made to store the structural variant output files:
 ```
-mkdir cuteSV_output
+mkdir cuteSV_output_chr9
 ```
 
 A Slurm script 'cutesv.wg.qsh' to call structural variants on the whole-genome BAM file and generate VCF statistics:
@@ -101,7 +101,7 @@ The script:
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-mkdir -p cuteSV_output_chr9
+mkdir -p cuteSV_output_chr9 
 
 # Extract Chr 9 using the exact header name
 samtools view -b CherBrave3.bam "AppSpring_1.0.0_Hap1_Chr09" > CherBrave3_chr9.bam
