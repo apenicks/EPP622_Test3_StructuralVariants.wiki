@@ -12,7 +12,7 @@ conda activate svs
 
 The directory was made in:
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_data/
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/
 ```
 
 A slurm job submission script 'minimap2_wg.qsh' to map the pre-trimmed Cornus florida Brave-3 reads 'CherBrave3.trimmed.fq.gz' against the complete reference genome 'AppSpring_1.0.0_Hap1.Chr.fasta', bypassing 'fastplong' re-execution:  
@@ -40,7 +40,7 @@ Text for the script:
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-WG_REF="/lustre/isaac24/proj/UTK0505/module3_data/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta"
+WG_REF="/lustre/isaac24/proj/UTK0505/module3_test/reference_genome/AppSpring_1.0.0_Hap1.Chr.fasta"
 FASTQ="CherBrave3.trimmed.fq.gz"
 SAMPLE="CherBrave3_wg"
 
