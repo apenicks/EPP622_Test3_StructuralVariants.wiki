@@ -1,9 +1,15 @@
 
 **Explanation:** The command filters the VCF statistical file information to extract summary metrics marked with the "SN" prefix. It then removes the redundant prefix column to output a readable list of key variant statistics. 
 
-**Command:** grep "^SN" cuteSV_output_chr9/CherBrave3_chr9.vcf.stats.txt | cut -f 2-
+**Command:** 
+```
+grep "^SN" cuteSV_output_chr9/CherBrave3_chr9.vcf.stats.txt | cut -f 2-
+```
 
-**Command:** grep "^SN" cuteSV_output_wg/CherBrave3_wg.vcf.stats.txt | cut -f 2-
+**Command:** 
+```
+grep "^SN" cuteSV_output_wg/CherBrave3_wg.vcf.stats.txt | cut -f 2-
+```
 
 | Sample | Chromosome 9 Run (CherBrave3_chr9) | Whole-Genome Run (CherBrave3_wg)| 
 | --- | --- | --- | 
@@ -28,8 +34,14 @@
 
 
 **Coverage Details of the Chromosome 9**
-**Command:** cat CherBrave3_chr9.coverage.txt
-**File Location of 'Cherbrave3.coveragetxt':** /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2
+**Command:** 
+```
+cat CherBrave3_chr9.coverage.txt
+```
+**File Location of 'Cherbrave3.coveragetxt':** 
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2
+```
 
 | Chromosome | startpos | endpos | numreads | covbases | coverage | meandepth | meanbaseq | meanmapq |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
@@ -37,8 +49,14 @@
 
 
 **Coverage Details of the Whole-Genome**
-**Command:** cat CherBrave3_wg.coverage.txt
-**File Location of 'Cherbrave3_wg.coveragetxt':** /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2
+**Command:** 
+```
+cat CherBrave3_wg.coverage.txt
+```
+**File Location of 'Cherbrave3_wg.coveragetxt':** 
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2
+```
 
 | Chromosome | startpos | endpos | numreads | covbases | coverage | meandepth | meanbaseq | meanmapq |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
