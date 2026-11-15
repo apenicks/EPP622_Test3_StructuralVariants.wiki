@@ -1,0 +1,1 @@
+Put the full path to the stats file in your wiki.
