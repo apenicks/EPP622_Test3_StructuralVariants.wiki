@@ -17,9 +17,11 @@ samtools stats CherBrave3_wg.bam > CherBrave3_wg.bam.stats.txt
 ```
 
 **Whole-Genome BAM Stats File:**
-
+```
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/CherBrave3_wg.bam.stats.txt
+```
 
 **Chromosome 9 BAM Stats File:**
-
+```
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/CherBrave3_chr9.bam.stats.txt
+```
