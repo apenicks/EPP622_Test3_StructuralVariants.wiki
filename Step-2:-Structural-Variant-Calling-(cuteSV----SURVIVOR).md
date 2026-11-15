@@ -72,7 +72,7 @@ VCF Statstics Path:
 /lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2/cuteSV_output/CherBrave3_wg.vcf.stats.txt
 ```
 
-The step was repeated for chromosome 9.
+##The step was repeated for chromosome 9.
 
 A new directory is made to store the structural variant output files:
 ```
