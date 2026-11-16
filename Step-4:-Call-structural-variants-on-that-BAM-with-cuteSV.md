@@ -155,3 +155,20 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
 
 
+SURVIVOR stats Summary Indicating the zygosity states across the VCF files: 
+Genotype Counts (0/0, 0/1, 1/1)
+
+0/0 (Homozygous Reference / Non-variant sites):
+AppSpring2.vcf: 5,174 | CherBrave3.vcf: 9,560
+
+0/1 (Heterozygous Variant):
+AppSpring2.vcf: 9,218 | CherBrave3.vcf: 11,230
+
+1/1 (Homozygous Alternate Variant):
+AppSpring2.vcf: 7,076 | CherBrave3.vcf: 9,305
+
+Imprecise Variant Flag (IMPRECISE)
+IMPRECISE counts:
+AppSpring2.vcf: 5,175 | CherBrave3.vcf: 9,561
+
+Meaning: This indicates variants where exact breakpoint coordinates could not be resolved with single-nucleotide precision (common with long-read mapping in repetitive or complex regions).
