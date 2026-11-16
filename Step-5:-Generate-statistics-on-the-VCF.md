@@ -71,3 +71,29 @@ cat CherBrave3_wg.coverage.txt
 | AppSpring_1.0.0_Hap1_Chr09 | 1 | 96,476,405 | 221,022 | 94,180,792 | 97.6205 | 25.609 | 80.8 | 52.7 | 
 | AppSpring_1.0.0_Hap1_Chr10 | 1 | 117,696,505 | 274958 | 115818088 | 98.404 | 26.6288 | 80.8 | 52 | 
 | AppSpring_1.0.0_Hap1_Chr11 | 1 | 140,745,758 | 399431 | 137250725 | 97.5168 | 28.368 | 80.8 | 53.8 | 
+
+**Chromosome 9 Structural Variant Breakdown (by Type)** 
+Sample Name | Deletions (DEL) | Duplications (DUP) | Inversions (INV) | Insertions (INS) | Translocations (TRA) | Total SVs
+-- | -- | -- | -- | -- | -- | -- |
+CherBrave3 (CherBrave3.vcf.stats.txt_CHR) | 15,608 | 529 | 204 | 13,754 | 0 | 30,095 |
+AppSpring2 (AppSpring2.vcf.stats.txt_CHR) | 11,561 | 177 | 53 | 9,677 | 0 | 21,468 |
+
+File Path: 
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt
+
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt_CHR
+
+
+**Size Distribution Breakdown (from CherBrave3.vcf.stats.txt)**
+Size Range (Len) | Deletions (Del) | Duplications (Dup) | Inversions (Inv) | Insertions (Ins) | Translocations (Tra)
+-- | -- | -- | -- | -- | --
+0–50bp | 3,892 | 0 | 3 | 3,836 | 0
+50–100bp | 3,110 | 0 | 4 | 3,030 | 0
+100–1000bp | 5,529 | 104 | 57 | 4,115 | 0
+1000–10000bp | 2,411 | 338 | 73 | 2,712 | 0
+10000+bp | 666 | 87 | 67 | 61 | 0
+
+File Path: 
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf.stats.txt
+
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf.stats.txt_CHR
