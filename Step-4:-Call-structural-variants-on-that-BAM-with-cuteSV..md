@@ -64,6 +64,7 @@ Run the script
 sbatch run_chr9.qsh
 ```
 
+The purpose of the SURVIVOR command in your pipeline is to parse structural variant call files (.vcf) and generate comprehensive summary statistics. It quickly calculates key metrics like total variant counts, variant type breakdowns (such as insertions and deletions), and size distributions, giving you the essential data needed for your practical exam wiki tables.
 ```
 SURVIVOR stats AppSpring2.vcf -1 -1 -1 AppSpring2.vcf.stats.txt
 ```
@@ -114,6 +115,7 @@ Run the script
 sbatch run_chr9.qsh
 ```
 
+The purpose of the SURVIVOR command in your pipeline is to parse structural variant call files (.vcf) and generate comprehensive summary statistics. It quickly calculates key metrics like total variant counts, variant type breakdowns (such as insertions and deletions), and size distributions, giving you the essential data needed for your practical exam wiki tables.
 ```
 SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 ```
@@ -122,6 +124,15 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 | --- | --- | --- | --- | --- | --- | 
 | 30,095 | 15,608 | 529 | 13,754204 | 53 | 0 | 
 
+
+**Chromosome 9 / Targeted Run (AppSpring2 / Chr9) VCF File:**
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf
+```
+**VCF Stats File:**
+```
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf.stats.txt
+```
 
 **Whole-Genome Run (CherBrave3) VCF File:**
 ```
@@ -133,11 +144,4 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/CherBrave3.vcf.stats.txt
 ```
 
-**Chromosome 9 / Targeted Run (AppSpring2 / Chr9) VCF File:**
-```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf
-```
-**VCF Stats File:**
-```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf.stats.txt
-```
+
