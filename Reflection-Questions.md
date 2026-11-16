@@ -1,5 +1,3 @@
-**Reflection (~150 words; no minimum, but answer all questions):**
-
 **1.) Compare your minimap2 mapping stats from the lab (chromosome 9 only) against the whole-genome run. Which stats are red flags now that you have something to compare them to? Cite the actual numbers.**
 
 Comparing the targeted Chromosome 9 mapping against the whole-genome run indicates alignment red flags, notably massive inflation in multi-mapping ambiguity, soft-clipped bases, and high mismatch rates. In a single-chromosome reference, non-target reads originating from homologous chromosomes, paralogous gene families, and repetitive transposable elements have nowhere else to anchor. As a result, the aligner forces these ambiguous sequences to improperly map onto Chromosome 9, creating massive alignment artifacts and distorting coverage profiles with erratic depth spikes. Unlike a clean whole-genome alignment that segregates reads to their true loci, partial-reference mapping overwhelms the aligner with ambiguous matches, inflating error rates, mismatch frequencies, and indel counts to falsely indicate extreme sequence divergence and structural instability.
