@@ -16,7 +16,7 @@ mkdir 03_cutesv
 Slurm Script 
 ```
 #!/bin/bash
-#SBATCH --job-name=cutesv_chr9
+#SBATCH --job-name cutesv_chr9
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=8
 #SBATCH -A ISAAC-UTK0505
@@ -30,33 +30,31 @@ Slurm Script
 eval "$(conda shell.bash hook)"
 conda activate svs
 
-# Define working directory and data paths
-WORKDIR="/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2"
-DATA_DIR="/lustre/isaac24/proj/UTK0505/module3_data"
-cd $WORKDIR
+# Run cutesv on Chromosome 9 sequence sets
+for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/*chr9*bam
+do
+ # The */ matches any text ending with a forward slash.
+  SAMPLE="${BAM##*/}"
+  # second, remove .bam from the file name
+  SAMPLE="${SAMPLE%.bam}"
 
-echo "=== Starting Chromosome 9 Pipeline at $(date) ==="
+  # We need a working directory, separate for each sample, for cutesv
+  mkdir -p ${SAMPLE}_workdir
 
-# 1. Generate BAM stats and coverage reports
-samtools stats CherBrave3_chr9.bam > CherBrave3_chr9.bam.stats.txt
-samtools coverage CherBrave3_chr9.bam > CherBrave3_chr9.coverage.txt
-
-# 2. Run cuteSV using the Chromosome 9 reference FASTA
-mkdir -p cuteSV_output_chr9
-cuteSV \
-  CherBrave3_chr9.bam \
-  $DATA_DIR/reference/AppSpring_Hap1_Chr9.fasta \
-  CherBrave3_chr9.vcf \
-  cuteSV_output_chr9/ \
+  cuteSV \
+  $BAM \
+  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.Chr.fasta \
+  $SAMPLE.vcf \
+  ${SAMPLE}_workdir \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
   --diff_ratio_merging_DEL 0.5 \
   --genotype \
-  --threads 8
+  --threads 8 \
+  --chr AppSpring_1.0.0_Hap1_Chr09
 
-# 3. Generate VCF stats using SURVIVOR
-SURVIVOR stats CherBrave3_chr9.vcf -1 -1 -1 cuteSV_output_chr9/CherBrave3_chr9.vcf.stats.txt
+done
 ```
 
 Run the script 
@@ -81,22 +79,37 @@ SURVIVOR stats AppSpring2.vcf -1 -1 -1 AppSpring2.vcf.stats.txt
 
 Whole-Genome
 ```
-DATA_DIR="/lustre/isaac24/proj/UTK0505/module3_data"
-cd $WORKDIR
+#!/bin/bash
+#SBATCH --job-name cutesv_wg
+#SBATCH --nodes=1
+#SBATCH --cpus-per-task=8
+#SBATCH -A ISAAC-UTK0505
+#SBATCH --partition=campus
+#SBATCH --qos=campus
+#SBATCH --time=12:00:00
+#SBATCH --mail-type=BEGIN,END,FAIL
+#SBATCH --mail-user=apenicks@utk.edu
 
-echo "=== Starting Whole-Genome Pipeline at $(date) ==="
+# Activate the conda environment
+eval "$(conda shell.bash hook)"
+conda activate svs
 
-# 1. Generate BAM stats and coverage
-samtools stats CherBrave3_wg.bam > CherBrave3_wg.bam.stats.txt
-samtools coverage CherBrave3_wg.bam > CherBrave3_wg.coverage.txt
+# Run cutesv on whole-genome sequence sets
+for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/*bam
+do
+ # The */ matches any text ending with a forward slash.
+  SAMPLE="${BAM##*/}"
+  # second, remove .bam from the file name
+  SAMPLE="${SAMPLE%.bam}"
 
-# 2. Run cuteSV
-mkdir -p cuteSV_output_wg
-cuteSV \
-  CherBrave3_wg.bam \
-  $DATA_DIR/reference/AppSpring_1.0.0_Hap1.Chr.fasta \
-  CherBrave3_wg.vcf \
-  cuteSV_output_wg/ \
+  # We need a working directory, separate for each sample, for cutesv
+  mkdir -p ${SAMPLE}_workdir
+
+  cuteSV \
+  $BAM \
+  /lustre/isaac24/proj/UTK0505/module3_data/AppSpring_1.0.0_Hap1.fasta \
+  $SAMPLE.vcf \
+  ${SAMPLE}_workdir \
   --max_cluster_bias_INS 1000 \
   --diff_ratio_merging_INS 0.9 \
   --max_cluster_bias_DEL 1000 \
@@ -104,10 +117,7 @@ cuteSV \
   --genotype \
   --threads 8
 
-# 3. Generate VCF stats
-bcftools stats CherBrave3_wg.vcf > cuteSV_output_wg/CherBrave3_wg.vcf.stats.txt
-
-echo "=== Whole-Genome Pipeline Completed at $(date) ==="
+done
 ```
 
 Run the script 
