@@ -85,6 +85,7 @@ File Path:
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt_CHR
 
 
+
 **Size Distribution Breakdown (from CherBrave3.vcf.stats.txt)**
 Size Range (Len) | Deletions (Del) | Duplications (Dup) | Inversions (Inv) | Insertions (Ins) | Translocations (Tra)
 -- | -- | -- | -- | -- | --
