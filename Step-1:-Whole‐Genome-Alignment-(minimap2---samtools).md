@@ -74,12 +74,12 @@ Reference Genome Path:
 
 Coordinate-Sorted BAM Path:
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2/CherBrave3_wg.bam
+/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2_cutesv/CherBrave3_wg.bam
 ```
 
 Mapping Statistics Path:
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2/CherBrave3_wg.stats.txt
+/lustre/isaac24/proj/UTK0505/apenicks/module3_data/02_minimap2_cutesv/CherBrave3_wg.stats.txt
 ```
 
 
