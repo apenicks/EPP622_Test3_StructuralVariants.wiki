@@ -79,6 +79,7 @@ CherBrave3 (CherBrave3.vcf.stats.txt_CHR) | 15,608 | 529 | 204 | 13,754 | 0 | 30
 AppSpring2 (AppSpring2.vcf.stats.txt_CHR) | 11,561 | 177 | 53 | 9,677 | 0 | 21,468 |
 
 File Path: 
+
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt
 
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt_CHR
@@ -93,7 +94,9 @@ Size Range (Len) | Deletions (Del) | Duplications (Dup) | Inversions (Inv) | Ins
 1000–10000bp | 2,411 | 338 | 73 | 2,712 | 0
 10000+bp | 666 | 87 | 67 | 61 | 0
 
+
 File Path: 
+
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf.stats.txt
 
 /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf.stats.txt_CHR
