@@ -6,9 +6,9 @@
 Conda activate svs
 ```
 
-**Make a new directory:** 
+**Access directory:** 
 ```
-mkdir 03_cutesv
+02_minimaps2_cuteSV
 ```
 
 **Chromosome 9**
@@ -31,7 +31,7 @@ eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run cutesv on Chromosome 9 sequence sets
-for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/*chr9*bam
+for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cuteSV/*chr9*bam
 do
  # The */ matches any text ending with a forward slash.
   SAMPLE="${BAM##*/}"
@@ -95,7 +95,7 @@ eval "$(conda shell.bash hook)"
 conda activate svs
 
 # Run cutesv on whole-genome sequence sets
-for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2/*bam
+for BAM in /lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cuteSV/*bam
 do
  # The */ matches any text ending with a forward slash.
   SAMPLE="${BAM##*/}"
@@ -137,21 +137,21 @@ SURVIVOR stats CherBrave3.vcf -1 -1 -1 CherBrave3.vcf.stats.txt
 
 **Chromosome 9 / Targeted Run (AppSpring2 / Chr9) VCF File:**
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf
 ```
 **VCF Stats File:**
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/AppSpring2.vcf.stats.txt
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/AppSpring2.vcf.stats.txt
 ```
 
 **Whole-Genome Run (CherBrave3) VCF File:**
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/CherBrave3.vcf
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf
 ```
 
 **VCF Stats File:**
 ```
-/lustre/isaac24/proj/UTK0505/apenicks/module3_test/03_cutesv/CherBrave3.vcf.stats.txt
+/lustre/isaac24/proj/UTK0505/apenicks/module3_test/02_minimap2_cutesv/CherBrave3.vcf.stats.txt
 ```
 
 
