@@ -122,7 +122,7 @@ done
 
 Run the script 
 ```
-sbatch run_chr9.qsh
+sbatch run_wg.qsh
 ```
 
 The purpose of the SURVIVOR command in your pipeline is to parse structural variant call files (.vcf) and generate comprehensive summary statistics. It quickly calculates key metrics like total variant counts, variant type breakdowns (such as insertions and deletions), and size distributions, giving you the essential data needed for your practical exam wiki tables.
